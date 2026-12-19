@@ -1,0 +1,7 @@
+requests
+pymupdf
+numpy
+pandas
+sentence-transformers
+torch
+jupyter

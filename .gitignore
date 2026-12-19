@@ -1,0 +1,9 @@
+pdfs/
+textos/
+textos_limpios/
+textos_sin_referencias/
+fragmentos.jsonl
+embeddings.npy
+.ipynb_checkpoints/
+02_embeddings2.ipynb
+descarga-limpieza-papers.ipynb
